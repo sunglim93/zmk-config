@@ -1,0 +1,14 @@
+description: Mouse movement with a toggleable reduced speed
+compatible: "zmk,behavior-mouse-speed-move"
+include: one_param.yaml
+
+properties:
+  x-input-code:
+    type: int
+    required: true
+  y-input-code:
+    type: int
+    required: true
+  trigger-period-ms:
+    type: int
+    default: 16
