@@ -1112,8 +1112,8 @@
         mac_mouse {
             bindings = <
 &trans  &trans  &trans               &trans        &trans          &trans             &trans  &trans             &trans             &trans             &trans  &trans
-&trans  &trans  &trans               &shift_click  &double_click   &trans             &trans  &trans             &mouse_speed_move  &trans             &trans  &trans
-&trans  &trans  &mouse_speed_toggle  &mkp MB2      &mkp MB1        &mkp MB3           &trans  &mouse_speed_move  &mouse_speed_move  &mouse_speed_move  &trans  &trans
+&trans  &trans  &trans               &shift_click  &double_click   &trans             &trans  &trans             &mouse_speed_move MOVE_UP  &trans             &trans  &trans
+&trans  &trans  &mouse_speed_toggle  &mkp MB2      &mkp MB1        &mkp MB3           &trans  &mouse_speed_move MOVE_LEFT &mouse_speed_move MOVE_DOWN  &mouse_speed_move MOVE_RIGHT  &trans  &trans
 &trans  &trans  &msc SCRL_LEFT       &msc SCRL_UP  &msc SCRL_DOWN  &msc SCRL_RIGHT    &trans  &trans             &trans             &trans             &trans  &trans
                                      &trans        &trans          &trans             &trans  &trans             &trans
             >;
