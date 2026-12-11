@@ -944,6 +944,15 @@
             #binding-cells = <0>;
             bindings = <&kp H &kp T &kp T &kp P &kp S &kp COLON &kp FSLH &kp FSLH &kp J &kp I &kp R &kp A &kp DOT &kp T &kp I &kp N &kp Y &kp S &kp P &kp E &kp C &kp K &kp DOT &kp C &kp O &kp M &kp FSLH &kp B &kp R &kp O &kp W &kp S &kp E &kp FSLH &kp LS(S) &kp LS(E) &kp LS(C) &kp LS(R) &kp LS(E) &kp LS(V) &kp MINUS>;
             label = "JIRA_URL";
+            tap-ms = <40>;
+        };
+
+        c_ex: c_ex {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&none &kp E &kp X &kp P &kp L &kp A &kp I &kp N &kp SPACE &kp I &kp N &kp SPACE &kp S &kp I &kp M &kp P &kp L &kp E &kp SPACE &kp T &kp E &kp R &kp M &kp S>;
+            label = "C_EX";
+            tap-ms = <40>;
         };
     };
 
