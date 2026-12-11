@@ -636,7 +636,7 @@
             };
 
             w_code_block {
-                sequence = <W C>;
+                sequence = <W T>;
                 bindings = <&ptm_codeBlock>;
             };
 
