@@ -669,7 +669,7 @@
             c_explain {
                 sequence = <C E>;
                 bindings = <&c_ex>;
-            }
+            };
         };
     };
 
