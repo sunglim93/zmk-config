@@ -991,7 +991,7 @@
 &none  &none     &none     &none                              &none                            &none    &none          &none         &none         &none         &none      &none
 &none  &fish1    &fish2    &fish3                             &none                            &none    &kp SLASH      &as N7        &as N8        &as N9        &none      &none
 &none  &none     &none     &kp LA(LC(Q))                      &kp LA(LC(E))                    &none    &kp PERIOD     &as NUMBER_4  &as N5        &as NUMBER_6  &kp PLUS   &none
-&none  &mkp MB4  &mkp MB5  &holdTap (LC(NUMBER_1)) LC(PG_UP)  &holdTap (LC(N9)) LC(PAGE_DOWN)  &none    &as N0         &as NUMBER_1  &as NUMBER_2  &as NUMBER_3  &kp MINUS  &none
+&none  &mkp MB4  &mkp MB5  &holdTap (LA(NUMBER_1)) LC(PG_UP)  &holdTap (LA(N9)) LC(PAGE_DOWN)  &none    &as N0         &as NUMBER_1  &as NUMBER_2  &as NUMBER_3  &kp MINUS  &none
                            &none                              &none                            &none    &kp BACKSPACE  &none         &none
             >;
         };
