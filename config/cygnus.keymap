@@ -30,7 +30,7 @@
 
         backtickTilde {
             bindings = <&as GRAVE>;
-            key-positions = <13 14 15>;
+            key-positions = <14 15 16>;
         };
 
         oneHand {
@@ -42,6 +42,7 @@
         esc {
             bindings = <&kp ESCAPE>;
             key-positions = <14 15>;
+            require-prior-idle-ms = <150>;
         };
 
         caps_word {
