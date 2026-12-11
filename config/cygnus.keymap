@@ -665,6 +665,11 @@
                 sequence = <U J>;
                 bindings = <&jira_url>;
             };
+
+            c_explain {
+                sequence = <C E>;
+                bindings = <&c_ex>;
+            }
         };
     };
 
