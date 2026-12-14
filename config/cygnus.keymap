@@ -959,6 +959,14 @@
             label = "C_EX";
             tap-ms = <40>;
         };
+
+        c_cp_pst: c_cp_pst {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp R &kp E &kp T &kp U &kp R &kp N &kp SPACE &kp T &kp H &kp A &kp T &kp SPACE &kp I &kp N &kp SPACE &kp A &kp SPACE &kp F &kp O &kp R &kp M &kp A &kp T &kp SPACE &kp T &kp H &kp A &kp T &kp SQT &kp S &kp SPACE &kp E &kp A &kp S &kp Y &kp SPACE &kp T &kp O &kp SPACE &kp C &kp O &kp P &kp Y &kp SPACE &kp P &kp A &kp S &kp T &kp E>;
+            label = "C_CP_PST";
+            tap-ms = <40>;
+        };
     };
 
     keymap {
