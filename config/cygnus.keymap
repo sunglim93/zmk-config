@@ -670,6 +670,11 @@
                 sequence = <C E>;
                 bindings = <&c_ex>;
             };
+
+            c_copy_paste {
+                sequence = <C P>;
+                bindings = <&c_cp_pst>;
+            }; 
         };
     };
 
