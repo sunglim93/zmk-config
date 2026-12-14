@@ -42,7 +42,7 @@
         esc {
             bindings = <&kp ESCAPE>;
             key-positions = <14 15>;
-            require-prior-idle-ms = <150>;
+            require-prior-idle-ms = <200>;
         };
 
         caps_word {
@@ -674,7 +674,7 @@
             c_copy_paste {
                 sequence = <C P>;
                 bindings = <&c_cp_pst>;
-            }; 
+            };
         };
     };
 
