@@ -676,6 +676,16 @@
                 sequence = <C P>;
                 bindings = <&c_cp_pst>;
             };
+
+            c_medium {
+                sequence = <C M>;
+                bindings = <&c_med>;
+            };
+
+            c_high {
+                sequence = <C H>;
+                bindings = <&c_hi>;
+            };
         };
     };
 
