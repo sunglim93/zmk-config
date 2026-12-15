@@ -973,6 +973,21 @@
             label = "C_CP_PST";
             tap-ms = <40>;
         };
+
+        c_med: c_med {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp L &kp E &kp T &kp SQT &kp S &kp SPACE &kp R &kp U &kp N &kp SPACE &kp T &kp H &kp E &kp SPACE &kp M &kp E &kp D &kp I &kp U &kp M &kp UNDER &kp S &kp D &kp L &kp UNDER &kp T &kp O &kp O &kp L &kp SPACE &kp F &kp R &kp O &kp M &kp SPACE &kp S &kp D &kp L &kp MINUS &kp B &kp O &kp T &kp SPACE &kp F &kp O &kp R &kp SPACE &kp T &kp H &kp I &kp S &kp SPACE &kp S &kp D &kp L>;
+            label = "C_MED";
+            tap-ms = <30>;
+        };
+
+        c_hi: c_hi {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp L &kp E &kp T &kp SQT &kp S &kp SPACE &kp R &kp U &kp N &kp SPACE &kp T &kp H &kp E &kp SPACE &kp H &kp I &kp G &kp H &kp UNDER &kp S &kp D &kp L &kp UNDER &kp R &kp E &kp V &kp I &kp E &kp W &kp SPACE &kp T &kp O &kp O &kp L &kp SPACE &kp I &kp N &kp SPACE &kp S &kp D &kp L &kp MINUS &kp B &kp O &kp T &kp SPACE &kp F &kp O &kp R &kp SPACE &kp T &kp H &kp I &kp S &kp SPACE &kp S &kp D &kp L>;
+            label = "C_HI";
+        };
     };
 
     keymap {
